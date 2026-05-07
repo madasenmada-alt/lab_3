@@ -1,0 +1,40 @@
+body{
+    font-family: Arial;
+    margin:40px;
+    background-image: url('../resourses/background.jpg');
+}
+
+table{
+    border-collapse: collapse;
+    margin-top:20px;
+    background-color: white;
+}
+
+td,th, select, input{
+    border:1px solid #ccc;
+    padding:8px 12px;
+    background-color: white;
+    font-size: 15px;
+}
+
+#error{
+    color:red; 
+    margin-top:10px;
+    font-weight: bolder;
+    font-size: 30px;
+    background-color: white;
+    width: 15%;
+}
+
+label {
+    font-weight: bold;
+    font-size: 15px;
+    background-color: white;
+    text-align: justify;
+}
+h1 {
+    font-weight: bold;
+    font-size: 40px;
+    background-color: white;
+    text-align: justify;
+}

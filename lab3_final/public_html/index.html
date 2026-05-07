@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<!--
+Бобрышева Полина 25ВП2. Вариант 2, лабораторная 3
+-->
+<html>
+    <head>
+        <title>Lab3</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" href="#">
+        <link rel="stylesheet" href="css/style.css">
+        <script  src="javascript/script.js"></script>
+
+    </head>
+
+    <body>
+        <h1>Лаборатнорная 3. Бобрышева Полина 25ВП2. Вариант 2</h1>
+        <h1>Задание: Часы, показывающие время разных часовых поясов</h1>
+        <br>
+
+        <label>Введите время:</label>
+        <input type="time" id="time">
+
+        <br><br>
+
+        <label>Ваш часовой пояс:</label>
+        <select id="fromTZ">
+            <option value="3">UTC+3</option>
+            <option value="0">UTC+0</option>
+            <option value="-5">UTC-5</option>
+            <option value="1">UTC+1</option>
+            <option value="9">UTC+9</option>
+        </select>
+
+        <br><br>
+
+        <label>Перевести в:</label>
+        <select id="toTZ">
+            <option value="3">UTC+3</option>
+            <option value="0">UTC+0</option>
+            <option value="-5">UTC-5</option>
+            <option value="1">UTC+1</option>
+            <option value="9">UTC+9</option>
+        </select>
+
+        <br><br>
+
+        <button onclick="convertTime()">Перевести</button>
+        <div id="error"></div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Введенное время</th>
+                    <th>Из</th>
+                    <th>В</th>
+                    <th>Результат</th>
+                </tr>
+            </thead>
+
+            <tbody id="tableBody"></tbody>
+        </table>
+
+    </body>
+</html>
